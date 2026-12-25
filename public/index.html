@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#7a1f2b" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237a1f2b'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='19' font-weight='700' fill='%23c9a227' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E"
+    />
+    <title>WEDORA | Wedding Organizer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="auth-screen" class="auth-screen">
+      <div class="auth-brand-panel">
+        <div class="brand-lockup">
+          <div class="brand-name">WEDORA</div>
+          <div class="brand-subtitle">WEDDING ORGANIZER</div>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="brand-bottom">
+          A beautiful beginning<br /><span>starts with a plan.</span>
+        </div>
+        <div class="brand-orbit orbit-one"></div>
+        <div class="brand-orbit orbit-two"></div>
+      </div>
+      <div class="auth-panel">
+        <div class="auth-inner">
+          <div class="small-gold-rule"></div>
+          <div id="auth-login-view">
+            <h1>Welcome to Wedora</h1>
+            <p class="auth-subtitle">
+              Masuk untuk melanjutkan persiapan hari spesialmu.
+            </p>
+            <form id="gate-login-form" class="auth-form">
+              <label
+                >Email<input
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="Masukkan email"
+              /></label>
+              <label
+                >Password<input
+                  name="password"
+                  type="password"
+                  required
+                  autocomplete="current-password"
+                  placeholder="Masukkan password"
+              /></label>
+              <button type="submit" class="primary auth-submit">MASUK</button>
+              <p class="auth-switch">
+                Belum punya akun?
+                <button type="button" data-auth-tab="register">
+                  Daftar sekarang
+                </button>
+              </p>
+            </form>
+          </div>
+          <div id="auth-register-view" hidden>
+            <h1>Create Your Account</h1>
+            <p class="auth-subtitle">
+              Daftar untuk mulai merencanakan pernikahanmu.
+            </p>
+            <form id="gate-register-form" class="auth-form register-form">
+              <label
+                >Nama Lengkap<input
+                  name="nama"
+                  required
+                  autocomplete="name"
+                  placeholder="Masukkan nama lengkap"
+              /></label>
+              <label
+                >Email<input
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="Masukkan email"
+              /></label>
+              <label
+                >Password<input
+                  name="password"
+                  type="password"
+                  required
+                  minlength="8"
+                  maxlength="128"
+                  autocomplete="new-password"
+                  placeholder="Masukkan password"
+              /></label>
+              <label
+                >Konfirmasi Password<input
+                  name="konfirmasi"
+                  type="password"
+                  required
+                  minlength="8"
+                  maxlength="128"
+                  autocomplete="new-password"
+                  placeholder="Ulangi password"
+              /></label>
+              <button type="submit" class="primary auth-submit">DAFTAR</button>
+              <p class="auth-switch">
+                Sudah punya akun?
+                <button type="button" data-auth-tab="login">Masuk</button>
+              </p>
+            </form>
+          </div>
+          <p
+            id="auth-message"
+            class="auth-feedback"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </div>
+      </div>
+    </section>
+    <div id="app-root" hidden>
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div>WEDORA</div>
+          <small>WEDDING ORGANIZER</small>
+        </div>
+        <nav id="menu">
+          <button class="active" data-page="dashboard">
+            <span>⌂</span> Dashboard
+          </button>
+          <button data-page="timeline"><span>◷</span> Timeline</button>
+          <div class="menu-label">Alur Perencanaan</div>
+          <button data-page="plan"><span class="menu-step">1</span> Wedding Plan</button>
+          <button data-page="budget"><span class="menu-step">2</span> Budget</button>
+          <button data-page="paket"><span class="menu-step">3</span> Pilih Vendor</button>
+          <button data-page="checklist"><span class="menu-step">4</span> Checklist</button>
+          <button data-page="reports"><span class="menu-step">5</span> Laporan</button>
+          <div class="menu-label">Lainnya</div>
+          <button data-page="admin" id="menu-admin" hidden>
+            <span>★</span> Admin
+          </button>
+          <button data-page="settings"><span>⚙</span> Settings</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="mini-emblem">W</div>
+          <div>
+            <strong id="sidebar-user">Wedding Planner</strong
+            ><small id="sidebar-role">Wedding workspace</small>
+          </div>
+          <button id="logout-button" title="Keluar" aria-label="Keluar">
+            ↪
+          </button>
+        </div>
+      </aside>
+      <div class="main-shell">
+        <header class="page-header">
+          <div>
+            <h1 id="page-title">Dashboard</h1>
+            <p id="page-subtitle">
+              Selamat datang kembali! Yuk, siapkan hari spesialmu.
+            </p>
+          </div>
+          <div class="header-right">
+            <span id="connection" class="connection">Memeriksa server...</span
+            ><span class="avatar">W</span>
+          </div>
+        </header>
+        <main id="content"><div class="loading-card">Memuat data...</div></main>
+        <footer>WEDORA • Wedding Organizer</footer>
+      </div>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

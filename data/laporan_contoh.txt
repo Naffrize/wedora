@@ -1,0 +1,25 @@
+LAPORAN WEDORA
+Pasangan : Sarira & Leya
+Tanggal  : 2027-06-20
+Dibuat   : 2026-11-12
+
+BUDGET TERPAKAI : Rp0
+VENDOR DIPILIH  : 0 / 9
+TASK SELESAI    : 2 / 5
+
+Budget Summary
+  Total Budget   : Rp150.000.000
+  Total Terpakai : Rp0
+  Sisa Budget    : Rp150.000.000
+  Penggunaan     : 0% digunakan
+
+Wedding Progress
+  Vendor              : 0 / 9
+  Checklist           : 2 / 5
+  Overall Preparation : 40%
+
+Wedding Plan Status
+  Persiapan masih perlu dipercepat
+  2 dari 5 tugas telah selesai. Tetap pantau vendor dan anggaranmu
+
+Vendor Dipilih

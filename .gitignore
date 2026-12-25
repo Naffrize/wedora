@@ -1,0 +1,10 @@
+# Hasil kompilasi
+*.exe
+*.o
+/wedora
+/wedora_server
+/wedora_test
+
+# Berkas yang dibuat saat aplikasi berjalan
+laporan/
+public/uploads/
