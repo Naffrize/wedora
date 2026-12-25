@@ -63,11 +63,11 @@ Proyek ini dikerjakan oleh Kelompok 2 Kelas D untuk mata kuliah Pemrograman Bero
 | Build | GNU Make, GCC (MSYS2 MinGW64 di Windows) |
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Browser<br/>public/"] -- "HTTP + JSON" --> B["Server.cpp<br/>REST API"]
-    B --> C["Class domain<br/>WeddingPlan, Budget, Vendor, ..."]
+    B --> C["Class domain<br/>WeddingPlan, Budget, Vendor"]
     B --> D["Database.cpp"]
-    D --> E[("MariaDB<br/>wedora_db")]
+    D --> E[("MariaDB")]
 ```
 
 ### Penerapan PBO
